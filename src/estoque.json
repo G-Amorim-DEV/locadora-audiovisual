@@ -1,0 +1,2102 @@
+[
+    {
+        "nome": "Canon 16-35mm f4",
+        "tipo": "Lente",
+        "serial": "LEN-001",
+        "valor_diaria": 40.23,
+        "disponivel": true
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-002",
+        "valor_diaria": 53.68,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-003",
+        "valor_diaria": 71.49,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-004",
+        "valor_diaria": 12.24,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-005",
+        "valor_diaria": 16.85,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-006",
+        "valor_diaria": 30.54,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-007",
+        "valor_diaria": 63.08,
+        "disponivel": true
+    },
+    {
+        "nome": "Tascam DR-40X",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-008",
+        "valor_diaria": 64.29,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom F8n",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-009",
+        "valor_diaria": 68.26,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-010",
+        "valor_diaria": 10.82,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony NP-F970",
+        "tipo": "Bateria",
+        "serial": "BAT-011",
+        "valor_diaria": 9.82,
+        "disponivel": false
+    },
+    {
+        "nome": "Rode NTG4+",
+        "tipo": "Microfone",
+        "serial": "MIC-012",
+        "valor_diaria": 33.47,
+        "disponivel": true
+    },
+    {
+        "nome": "Atomos Ninja V",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-013",
+        "valor_diaria": 59.76,
+        "disponivel": false
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-014",
+        "valor_diaria": 11.88,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-015",
+        "valor_diaria": 21.02,
+        "disponivel": true
+    },
+    {
+        "nome": "XLR 5m",
+        "tipo": "Cabo",
+        "serial": "CAB-016",
+        "valor_diaria": 12.78,
+        "disponivel": true
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-017",
+        "valor_diaria": 85.24,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure Light Dome II",
+        "tipo": "Softbox",
+        "serial": "SOF-018",
+        "valor_diaria": 18.21,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-019",
+        "valor_diaria": 39.28,
+        "disponivel": false
+    },
+    {
+        "nome": "DJI Air 3",
+        "tipo": "Drone",
+        "serial": "DRO-020",
+        "valor_diaria": 101.62,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-021",
+        "valor_diaria": 80.27,
+        "disponivel": true
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-022",
+        "valor_diaria": 78.07,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Pro 77",
+        "tipo": "Tripé",
+        "serial": "TRI-023",
+        "valor_diaria": 10.43,
+        "disponivel": true
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-024",
+        "valor_diaria": 19.85,
+        "disponivel": false
+    },
+    {
+        "nome": "Panasonic GH5",
+        "tipo": "Câmera",
+        "serial": "CÂM-025",
+        "valor_diaria": 101.23,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-026",
+        "valor_diaria": 16.5,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Pro 77",
+        "tipo": "Tripé",
+        "serial": "TRI-027",
+        "valor_diaria": 16.36,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-028",
+        "valor_diaria": 19.92,
+        "disponivel": true
+    },
+    {
+        "nome": "Sigma 50mm f1.4",
+        "tipo": "Lente",
+        "serial": "LEN-029",
+        "valor_diaria": 33.02,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony 85mm f1.8",
+        "tipo": "Lente",
+        "serial": "LEN-030",
+        "valor_diaria": 62.68,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-031",
+        "valor_diaria": 68.61,
+        "disponivel": false
+    },
+    {
+        "nome": "DJI Mavic 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-032",
+        "valor_diaria": 168.84,
+        "disponivel": true
+    },
+    {
+        "nome": "Samsung Pro Plus 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-033",
+        "valor_diaria": 13.69,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-034",
+        "valor_diaria": 69.18,
+        "disponivel": true
+    },
+    {
+        "nome": "SanDisk Extreme 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-035",
+        "valor_diaria": 7.66,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI RS3",
+        "tipo": "Gimbal",
+        "serial": "GIM-036",
+        "valor_diaria": 88.01,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Softbox 60x90cm",
+        "tipo": "Softbox",
+        "serial": "SOF-037",
+        "valor_diaria": 19.44,
+        "disponivel": true
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-038",
+        "valor_diaria": 13.59,
+        "disponivel": true
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-039",
+        "valor_diaria": 9.47,
+        "disponivel": true
+    },
+    {
+        "nome": "Nanlite Forza 60B",
+        "tipo": "Iluminação",
+        "serial": "ILU-040",
+        "valor_diaria": 89.01,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Softbox 60x90cm",
+        "tipo": "Softbox",
+        "serial": "SOF-041",
+        "valor_diaria": 19.47,
+        "disponivel": true
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-042",
+        "valor_diaria": 84.39,
+        "disponivel": true
+    },
+    {
+        "nome": "Soundcraft Notepad 12FX",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-043",
+        "valor_diaria": 93.9,
+        "disponivel": false
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-044",
+        "valor_diaria": 96.85,
+        "disponivel": true
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-045",
+        "valor_diaria": 14.12,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-046",
+        "valor_diaria": 57.77,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-047",
+        "valor_diaria": 77.31,
+        "disponivel": false
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-048",
+        "valor_diaria": 69.02,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-049",
+        "valor_diaria": 23.07,
+        "disponivel": true
+    },
+    {
+        "nome": "ADJ MyDMX 3.0",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-050",
+        "valor_diaria": 62.68,
+        "disponivel": true
+    },
+    {
+        "nome": "Atomos Ninja V",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-051",
+        "valor_diaria": 81.46,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-052",
+        "valor_diaria": 46.88,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-053",
+        "valor_diaria": 26.24,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-054",
+        "valor_diaria": 24.91,
+        "disponivel": true
+    },
+    {
+        "nome": "ADJ MyDMX 3.0",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-055",
+        "valor_diaria": 30.69,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-056",
+        "valor_diaria": 52.01,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-057",
+        "valor_diaria": 139.64,
+        "disponivel": true
+    },
+    {
+        "nome": "USB-C 1m",
+        "tipo": "Cabo",
+        "serial": "CAB-058",
+        "valor_diaria": 12.7,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony 85mm f1.8",
+        "tipo": "Lente",
+        "serial": "LEN-059",
+        "valor_diaria": 42.41,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-060",
+        "valor_diaria": 72.62,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox SL-60W",
+        "tipo": "Iluminação",
+        "serial": "ILU-061",
+        "valor_diaria": 56.16,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Softbox 60x90cm",
+        "tipo": "Softbox",
+        "serial": "SOF-062",
+        "valor_diaria": 33.7,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Air 3",
+        "tipo": "Drone",
+        "serial": "DRO-063",
+        "valor_diaria": 146.95,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-064",
+        "valor_diaria": 85.12,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-065",
+        "valor_diaria": 12.95,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-066",
+        "valor_diaria": 150.31,
+        "disponivel": true
+    },
+    {
+        "nome": "BOYA BY-M1",
+        "tipo": "Microfone",
+        "serial": "MIC-067",
+        "valor_diaria": 29.73,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-068",
+        "valor_diaria": 45.5,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-069",
+        "valor_diaria": 84.8,
+        "disponivel": true
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-070",
+        "valor_diaria": 98.36,
+        "disponivel": true
+    },
+    {
+        "nome": "Rode NTG4+",
+        "tipo": "Microfone",
+        "serial": "MIC-071",
+        "valor_diaria": 41.86,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-072",
+        "valor_diaria": 23.19,
+        "disponivel": true
+    },
+    {
+        "nome": "Feelworld FW279",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-073",
+        "valor_diaria": 68.13,
+        "disponivel": true
+    },
+    {
+        "nome": "Panasonic GH5",
+        "tipo": "Câmera",
+        "serial": "CÂM-074",
+        "valor_diaria": 89.42,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure Light Dome II",
+        "tipo": "Softbox",
+        "serial": "SOF-075",
+        "valor_diaria": 17.48,
+        "disponivel": true
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-076",
+        "valor_diaria": 12.05,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-077",
+        "valor_diaria": 33.99,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure Light Dome II",
+        "tipo": "Softbox",
+        "serial": "SOF-078",
+        "valor_diaria": 25.53,
+        "disponivel": true
+    },
+    {
+        "nome": "Rode NTG4+",
+        "tipo": "Microfone",
+        "serial": "MIC-079",
+        "valor_diaria": 59.8,
+        "disponivel": false
+    },
+    {
+        "nome": "Canon 16-35mm f4",
+        "tipo": "Lente",
+        "serial": "LEN-080",
+        "valor_diaria": 63.86,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon R6",
+        "tipo": "Câmera",
+        "serial": "CÂM-081",
+        "valor_diaria": 149.65,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Pro 77",
+        "tipo": "Tripé",
+        "serial": "TRI-082",
+        "valor_diaria": 23.35,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-083",
+        "valor_diaria": 186.38,
+        "disponivel": true
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-084",
+        "valor_diaria": 76.47,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom F8n",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-085",
+        "valor_diaria": 69.88,
+        "disponivel": true
+    },
+    {
+        "nome": "SDI 10m",
+        "tipo": "Cabo",
+        "serial": "CAB-086",
+        "valor_diaria": 5.26,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-087",
+        "valor_diaria": 43.62,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-088",
+        "valor_diaria": 70.09,
+        "disponivel": true
+    },
+    {
+        "nome": "Tamron 70-200mm f2.8",
+        "tipo": "Lente",
+        "serial": "LEN-089",
+        "valor_diaria": 38.51,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-090",
+        "valor_diaria": 65.76,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-091",
+        "valor_diaria": 64.01,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-092",
+        "valor_diaria": 36.07,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer RGB Panel",
+        "tipo": "Iluminação",
+        "serial": "ILU-093",
+        "valor_diaria": 75.27,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-094",
+        "valor_diaria": 10.73,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-095",
+        "valor_diaria": 29.54,
+        "disponivel": true
+    },
+    {
+        "nome": "Soundcraft Notepad 12FX",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-096",
+        "valor_diaria": 64.12,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony 85mm f1.8",
+        "tipo": "Lente",
+        "serial": "LEN-097",
+        "valor_diaria": 53.33,
+        "disponivel": true
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-098",
+        "valor_diaria": 21.51,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-099",
+        "valor_diaria": 26.31,
+        "disponivel": true
+    },
+    {
+        "nome": "Blackmagic 6K Pro",
+        "tipo": "Câmera",
+        "serial": "CÂM-100",
+        "valor_diaria": 127.76,
+        "disponivel": true
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-101",
+        "valor_diaria": 35.3,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-102",
+        "valor_diaria": 49.63,
+        "disponivel": false
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-103",
+        "valor_diaria": 45.28,
+        "disponivel": true
+    },
+    {
+        "nome": "BOYA BY-M1",
+        "tipo": "Microfone",
+        "serial": "MIC-104",
+        "valor_diaria": 58.85,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-105",
+        "valor_diaria": 61.6,
+        "disponivel": true
+    },
+    {
+        "nome": "Sennheiser MKE 600",
+        "tipo": "Microfone",
+        "serial": "MIC-106",
+        "valor_diaria": 31.04,
+        "disponivel": true
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-107",
+        "valor_diaria": 48.2,
+        "disponivel": false
+    },
+    {
+        "nome": "USB-C 1m",
+        "tipo": "Cabo",
+        "serial": "CAB-108",
+        "valor_diaria": 14.9,
+        "disponivel": true
+    },
+    {
+        "nome": "Sigma 50mm f1.4",
+        "tipo": "Lente",
+        "serial": "LEN-109",
+        "valor_diaria": 29.86,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-110",
+        "valor_diaria": 90.04,
+        "disponivel": true
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-111",
+        "valor_diaria": 54.43,
+        "disponivel": true
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-112",
+        "valor_diaria": 57.12,
+        "disponivel": true
+    },
+    {
+        "nome": "Samsung Pro Plus 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-113",
+        "valor_diaria": 7.4,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-114",
+        "valor_diaria": 34.87,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-115",
+        "valor_diaria": 17.51,
+        "disponivel": true
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-116",
+        "valor_diaria": 23.69,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom F8n",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-117",
+        "valor_diaria": 37.3,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Softbox 60x90cm",
+        "tipo": "Softbox",
+        "serial": "SOF-118",
+        "valor_diaria": 29.87,
+        "disponivel": true
+    },
+    {
+        "nome": "Deity D3 Pro",
+        "tipo": "Microfone",
+        "serial": "MIC-119",
+        "valor_diaria": 32.64,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon 16-35mm f4",
+        "tipo": "Lente",
+        "serial": "LEN-120",
+        "valor_diaria": 46.84,
+        "disponivel": false
+    },
+    {
+        "nome": "BOYA BY-M1",
+        "tipo": "Microfone",
+        "serial": "MIC-121",
+        "valor_diaria": 59.12,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-122",
+        "valor_diaria": 19.25,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mini 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-123",
+        "valor_diaria": 121.11,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-124",
+        "valor_diaria": 52.63,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mini 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-125",
+        "valor_diaria": 101.61,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-126",
+        "valor_diaria": 61.57,
+        "disponivel": true
+    },
+    {
+        "nome": "ADJ MyDMX 3.0",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-127",
+        "valor_diaria": 41.57,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony 85mm f1.8",
+        "tipo": "Lente",
+        "serial": "LEN-128",
+        "valor_diaria": 41.14,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mini 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-129",
+        "valor_diaria": 126.8,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-130",
+        "valor_diaria": 98.44,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-131",
+        "valor_diaria": 41.01,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-132",
+        "valor_diaria": 32.78,
+        "disponivel": false
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-133",
+        "valor_diaria": 18.22,
+        "disponivel": true
+    },
+    {
+        "nome": "SDI 10m",
+        "tipo": "Cabo",
+        "serial": "CAB-134",
+        "valor_diaria": 6.34,
+        "disponivel": false
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-135",
+        "valor_diaria": 18.86,
+        "disponivel": true
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-136",
+        "valor_diaria": 12.73,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-137",
+        "valor_diaria": 16.48,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure 120D II",
+        "tipo": "Iluminação",
+        "serial": "ILU-138",
+        "valor_diaria": 59.71,
+        "disponivel": true
+    },
+    {
+        "nome": "BOYA BY-M1",
+        "tipo": "Microfone",
+        "serial": "MIC-139",
+        "valor_diaria": 46.03,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-140",
+        "valor_diaria": 93.03,
+        "disponivel": false
+    },
+    {
+        "nome": "Tascam DR-40X",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-141",
+        "valor_diaria": 66.22,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-142",
+        "valor_diaria": 52.24,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox SL-60W",
+        "tipo": "Iluminação",
+        "serial": "ILU-143",
+        "valor_diaria": 78.74,
+        "disponivel": true
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-144",
+        "valor_diaria": 67.99,
+        "disponivel": true
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-145",
+        "valor_diaria": 24.51,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom H6",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-146",
+        "valor_diaria": 54.81,
+        "disponivel": true
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-147",
+        "valor_diaria": 85.13,
+        "disponivel": false
+    },
+    {
+        "nome": "Zoom F8n",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-148",
+        "valor_diaria": 69.72,
+        "disponivel": true
+    },
+    {
+        "nome": "Panasonic GH5",
+        "tipo": "Câmera",
+        "serial": "CÂM-149",
+        "valor_diaria": 79.75,
+        "disponivel": true
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-150",
+        "valor_diaria": 12.11,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-151",
+        "valor_diaria": 175.26,
+        "disponivel": true
+    },
+    {
+        "nome": "SDI 10m",
+        "tipo": "Cabo",
+        "serial": "CAB-152",
+        "valor_diaria": 12.38,
+        "disponivel": true
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-153",
+        "valor_diaria": 11.47,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer RGB Panel",
+        "tipo": "Iluminação",
+        "serial": "ILU-154",
+        "valor_diaria": 53.38,
+        "disponivel": false
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-155",
+        "valor_diaria": 22.64,
+        "disponivel": true
+    },
+    {
+        "nome": "Deity D3 Pro",
+        "tipo": "Microfone",
+        "serial": "MIC-156",
+        "valor_diaria": 50.74,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-157",
+        "valor_diaria": 135.83,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-158",
+        "valor_diaria": 95.84,
+        "disponivel": true
+    },
+    {
+        "nome": "Samsung Pro Plus 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-159",
+        "valor_diaria": 5.5,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mavic 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-160",
+        "valor_diaria": 105.31,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-161",
+        "valor_diaria": 23.31,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-162",
+        "valor_diaria": 83.05,
+        "disponivel": true
+    },
+    {
+        "nome": "Samsung Pro Plus 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-163",
+        "valor_diaria": 12.1,
+        "disponivel": true
+    },
+    {
+        "nome": "Soundcraft Notepad 12FX",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-164",
+        "valor_diaria": 58.04,
+        "disponivel": true
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-165",
+        "valor_diaria": 57.48,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-166",
+        "valor_diaria": 67.04,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom H6",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-167",
+        "valor_diaria": 40.07,
+        "disponivel": false
+    },
+    {
+        "nome": "Canon LP-E6NH",
+        "tipo": "Bateria",
+        "serial": "BAT-168",
+        "valor_diaria": 12.1,
+        "disponivel": true
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-169",
+        "valor_diaria": 8.27,
+        "disponivel": true
+    },
+    {
+        "nome": "Tamron 70-200mm f2.8",
+        "tipo": "Lente",
+        "serial": "LEN-170",
+        "valor_diaria": 61.59,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon LP-E6NH",
+        "tipo": "Bateria",
+        "serial": "BAT-171",
+        "valor_diaria": 8.58,
+        "disponivel": true
+    },
+    {
+        "nome": "Tamron 70-200mm f2.8",
+        "tipo": "Lente",
+        "serial": "LEN-172",
+        "valor_diaria": 30.5,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-173",
+        "valor_diaria": 90.52,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-174",
+        "valor_diaria": 82.44,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon 16-35mm f4",
+        "tipo": "Lente",
+        "serial": "LEN-175",
+        "valor_diaria": 55.19,
+        "disponivel": true
+    },
+    {
+        "nome": "Feelworld FW279",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-176",
+        "valor_diaria": 51.19,
+        "disponivel": true
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-177",
+        "valor_diaria": 11.71,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure Light Dome II",
+        "tipo": "Softbox",
+        "serial": "SOF-178",
+        "valor_diaria": 28.82,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-179",
+        "valor_diaria": 30.94,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-180",
+        "valor_diaria": 90.24,
+        "disponivel": true
+    },
+    {
+        "nome": "Blackmagic 6K Pro",
+        "tipo": "Câmera",
+        "serial": "CÂM-181",
+        "valor_diaria": 76.52,
+        "disponivel": true
+    },
+    {
+        "nome": "Nanlite Forza 60B",
+        "tipo": "Iluminação",
+        "serial": "ILU-182",
+        "valor_diaria": 79.03,
+        "disponivel": true
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-183",
+        "valor_diaria": 53.9,
+        "disponivel": true
+    },
+    {
+        "nome": "Tamron 70-200mm f2.8",
+        "tipo": "Lente",
+        "serial": "LEN-184",
+        "valor_diaria": 32.0,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer RGB Panel",
+        "tipo": "Iluminação",
+        "serial": "ILU-185",
+        "valor_diaria": 64.31,
+        "disponivel": true
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-186",
+        "valor_diaria": 76.36,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon 16-35mm f4",
+        "tipo": "Lente",
+        "serial": "LEN-187",
+        "valor_diaria": 59.37,
+        "disponivel": true
+    },
+    {
+        "nome": "Sigma 50mm f1.4",
+        "tipo": "Lente",
+        "serial": "LEN-188",
+        "valor_diaria": 53.12,
+        "disponivel": true
+    },
+    {
+        "nome": "USB-C 1m",
+        "tipo": "Cabo",
+        "serial": "CAB-189",
+        "valor_diaria": 7.94,
+        "disponivel": true
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-190",
+        "valor_diaria": 64.53,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-191",
+        "valor_diaria": 48.18,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom H6",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-192",
+        "valor_diaria": 46.7,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon LP-E6NH",
+        "tipo": "Bateria",
+        "serial": "BAT-193",
+        "valor_diaria": 17.8,
+        "disponivel": false
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-194",
+        "valor_diaria": 7.82,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-195",
+        "valor_diaria": 71.82,
+        "disponivel": true
+    },
+    {
+        "nome": "Tascam DR-40X",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-196",
+        "valor_diaria": 49.23,
+        "disponivel": true
+    },
+    {
+        "nome": "SmallHD 702 Bright",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-197",
+        "valor_diaria": 65.67,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-198",
+        "valor_diaria": 11.9,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mini 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-199",
+        "valor_diaria": 149.41,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-200",
+        "valor_diaria": 111.07,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon C70",
+        "tipo": "Câmera",
+        "serial": "CÂM-201",
+        "valor_diaria": 104.35,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-202",
+        "valor_diaria": 8.32,
+        "disponivel": false
+    },
+    {
+        "nome": "Aputure Light Dome II",
+        "tipo": "Softbox",
+        "serial": "SOF-203",
+        "valor_diaria": 21.69,
+        "disponivel": false
+    },
+    {
+        "nome": "Canon R6",
+        "tipo": "Câmera",
+        "serial": "CÂM-204",
+        "valor_diaria": 104.27,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Pro 77",
+        "tipo": "Tripé",
+        "serial": "TRI-205",
+        "valor_diaria": 16.47,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mavic 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-206",
+        "valor_diaria": 129.83,
+        "disponivel": false
+    },
+    {
+        "nome": "Canon LP-E6NH",
+        "tipo": "Bateria",
+        "serial": "BAT-207",
+        "valor_diaria": 16.41,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom F8n",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-208",
+        "valor_diaria": 52.53,
+        "disponivel": true
+    },
+    {
+        "nome": "Soundcraft Notepad 12FX",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-209",
+        "valor_diaria": 86.7,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Air 3",
+        "tipo": "Drone",
+        "serial": "DRO-210",
+        "valor_diaria": 172.19,
+        "disponivel": true
+    },
+    {
+        "nome": "Tascam DR-40X",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-211",
+        "valor_diaria": 43.02,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon LP-E6NH",
+        "tipo": "Bateria",
+        "serial": "BAT-212",
+        "valor_diaria": 19.64,
+        "disponivel": true
+    },
+    {
+        "nome": "Atomos Ninja V",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-213",
+        "valor_diaria": 68.99,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-214",
+        "valor_diaria": 72.86,
+        "disponivel": true
+    },
+    {
+        "nome": "USB-C 1m",
+        "tipo": "Cabo",
+        "serial": "CAB-215",
+        "valor_diaria": 6.59,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom H6",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-216",
+        "valor_diaria": 54.76,
+        "disponivel": true
+    },
+    {
+        "nome": "Feelworld FW279",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-217",
+        "valor_diaria": 70.59,
+        "disponivel": true
+    },
+    {
+        "nome": "Benro A2573F",
+        "tipo": "Tripé",
+        "serial": "TRI-218",
+        "valor_diaria": 17.54,
+        "disponivel": true
+    },
+    {
+        "nome": "Sunlite Suite 3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-219",
+        "valor_diaria": 64.93,
+        "disponivel": false
+    },
+    {
+        "nome": "Nanlite Forza 60B",
+        "tipo": "Iluminação",
+        "serial": "ILU-220",
+        "valor_diaria": 36.99,
+        "disponivel": true
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-221",
+        "valor_diaria": 95.07,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox SL-60W",
+        "tipo": "Iluminação",
+        "serial": "ILU-222",
+        "valor_diaria": 64.71,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-223",
+        "valor_diaria": 24.06,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-224",
+        "valor_diaria": 31.79,
+        "disponivel": false
+    },
+    {
+        "nome": "Lexar Professional 256GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-225",
+        "valor_diaria": 17.08,
+        "disponivel": true
+    },
+    {
+        "nome": "Tascam DR-40X",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-226",
+        "valor_diaria": 71.34,
+        "disponivel": true
+    },
+    {
+        "nome": "Samsung Pro Plus 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-227",
+        "valor_diaria": 16.87,
+        "disponivel": false
+    },
+    {
+        "nome": "Roland R-07",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-228",
+        "valor_diaria": 63.18,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-229",
+        "valor_diaria": 95.73,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI Mini 3 Pro",
+        "tipo": "Drone",
+        "serial": "DRO-230",
+        "valor_diaria": 149.7,
+        "disponivel": true
+    },
+    {
+        "nome": "Rode NTG4+",
+        "tipo": "Microfone",
+        "serial": "MIC-231",
+        "valor_diaria": 34.06,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-232",
+        "valor_diaria": 81.27,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-233",
+        "valor_diaria": 47.82,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-234",
+        "valor_diaria": 50.43,
+        "disponivel": true
+    },
+    {
+        "nome": "Deity D3 Pro",
+        "tipo": "Microfone",
+        "serial": "MIC-235",
+        "valor_diaria": 40.16,
+        "disponivel": true
+    },
+    {
+        "nome": "BOYA BY-M1",
+        "tipo": "Microfone",
+        "serial": "MIC-236",
+        "valor_diaria": 30.39,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure 120D II",
+        "tipo": "Iluminação",
+        "serial": "ILU-237",
+        "valor_diaria": 61.71,
+        "disponivel": false
+    },
+    {
+        "nome": "Aputure Light Dome II",
+        "tipo": "Softbox",
+        "serial": "SOF-238",
+        "valor_diaria": 32.78,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Softbox 60x90cm",
+        "tipo": "Softbox",
+        "serial": "SOF-239",
+        "valor_diaria": 18.37,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer RGB Panel",
+        "tipo": "Iluminação",
+        "serial": "ILU-240",
+        "valor_diaria": 38.54,
+        "disponivel": true
+    },
+    {
+        "nome": "Panasonic GH5",
+        "tipo": "Câmera",
+        "serial": "CÂM-241",
+        "valor_diaria": 95.88,
+        "disponivel": false
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-242",
+        "valor_diaria": 11.55,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-243",
+        "valor_diaria": 33.87,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-244",
+        "valor_diaria": 11.54,
+        "disponivel": true
+    },
+    {
+        "nome": "Canon LP-E6NH",
+        "tipo": "Bateria",
+        "serial": "BAT-245",
+        "valor_diaria": 14.08,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-246",
+        "valor_diaria": 56.03,
+        "disponivel": true
+    },
+    {
+        "nome": "Samsung Pro Plus 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-247",
+        "valor_diaria": 9.3,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox 80cm Octa",
+        "tipo": "Softbox",
+        "serial": "SOF-248",
+        "valor_diaria": 31.51,
+        "disponivel": true
+    },
+    {
+        "nome": "Feelworld FW279",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-249",
+        "valor_diaria": 67.04,
+        "disponivel": true
+    },
+    {
+        "nome": "Atomos Ninja V",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-250",
+        "valor_diaria": 61.73,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure 120D II",
+        "tipo": "Iluminação",
+        "serial": "ILU-251",
+        "valor_diaria": 77.32,
+        "disponivel": true
+    },
+    {
+        "nome": "Blackmagic 6K Pro",
+        "tipo": "Câmera",
+        "serial": "CÂM-252",
+        "valor_diaria": 117.12,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox SL-60W",
+        "tipo": "Iluminação",
+        "serial": "ILU-253",
+        "valor_diaria": 53.28,
+        "disponivel": true
+    },
+    {
+        "nome": "Tascam DR-40X",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-254",
+        "valor_diaria": 76.08,
+        "disponivel": false
+    },
+    {
+        "nome": "Yamaha MG10XU",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-255",
+        "valor_diaria": 71.54,
+        "disponivel": true
+    },
+    {
+        "nome": "Zoom H6",
+        "tipo": "Gravador de Áudio",
+        "serial": "GRA-256",
+        "valor_diaria": 63.53,
+        "disponivel": true
+    },
+    {
+        "nome": "Nanlite Forza 60B",
+        "tipo": "Iluminação",
+        "serial": "ILU-257",
+        "valor_diaria": 75.49,
+        "disponivel": false
+    },
+    {
+        "nome": "Nikon Z6II",
+        "tipo": "Câmera",
+        "serial": "CÂM-258",
+        "valor_diaria": 131.9,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox SL-60W",
+        "tipo": "Iluminação",
+        "serial": "ILU-259",
+        "valor_diaria": 60.3,
+        "disponivel": true
+    },
+    {
+        "nome": "Aputure 120D II",
+        "tipo": "Iluminação",
+        "serial": "ILU-260",
+        "valor_diaria": 86.51,
+        "disponivel": true
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-261",
+        "valor_diaria": 11.49,
+        "disponivel": true
+    },
+    {
+        "nome": "Nanlite Forza 60B",
+        "tipo": "Iluminação",
+        "serial": "ILU-262",
+        "valor_diaria": 52.08,
+        "disponivel": true
+    },
+    {
+        "nome": "Godox SL-60W",
+        "tipo": "Iluminação",
+        "serial": "ILU-263",
+        "valor_diaria": 81.82,
+        "disponivel": true
+    },
+    {
+        "nome": "Feelworld FW279",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-264",
+        "valor_diaria": 51.95,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-265",
+        "valor_diaria": 59.78,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony 85mm f1.8",
+        "tipo": "Lente",
+        "serial": "LEN-266",
+        "valor_diaria": 45.14,
+        "disponivel": true
+    },
+    {
+        "nome": "Autel Evo II",
+        "tipo": "Drone",
+        "serial": "DRO-267",
+        "valor_diaria": 157.7,
+        "disponivel": false
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-268",
+        "valor_diaria": 16.44,
+        "disponivel": true
+    },
+    {
+        "nome": "Manfrotto 190X",
+        "tipo": "Tripé",
+        "serial": "TRI-269",
+        "valor_diaria": 22.53,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-270",
+        "valor_diaria": 19.67,
+        "disponivel": true
+    },
+    {
+        "nome": "Zhiyun Crane 3S",
+        "tipo": "Gimbal",
+        "serial": "GIM-271",
+        "valor_diaria": 91.38,
+        "disponivel": false
+    },
+    {
+        "nome": "SanDisk Extreme 128GB",
+        "tipo": "Cartão de Memória",
+        "serial": "CAR-272",
+        "valor_diaria": 14.23,
+        "disponivel": true
+    },
+    {
+        "nome": "Velbon EX-888",
+        "tipo": "Tripé",
+        "serial": "TRI-273",
+        "valor_diaria": 15.05,
+        "disponivel": true
+    },
+    {
+        "nome": "Rode NTG4+",
+        "tipo": "Microfone",
+        "serial": "MIC-274",
+        "valor_diaria": 42.4,
+        "disponivel": true
+    },
+    {
+        "nome": "Moza AirCross 3",
+        "tipo": "Gimbal",
+        "serial": "GIM-275",
+        "valor_diaria": 50.14,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-276",
+        "valor_diaria": 12.49,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Pro 77",
+        "tipo": "Tripé",
+        "serial": "TRI-277",
+        "valor_diaria": 15.76,
+        "disponivel": true
+    },
+    {
+        "nome": "Soundcraft Notepad 12FX",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-278",
+        "valor_diaria": 70.08,
+        "disponivel": true
+    },
+    {
+        "nome": "Blackmagic 6K Pro",
+        "tipo": "Câmera",
+        "serial": "CÂM-279",
+        "valor_diaria": 88.66,
+        "disponivel": false
+    },
+    {
+        "nome": "DJI Air 3",
+        "tipo": "Drone",
+        "serial": "DRO-280",
+        "valor_diaria": 190.81,
+        "disponivel": true
+    },
+    {
+        "nome": "Behringer Xenyx 802",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-281",
+        "valor_diaria": 85.34,
+        "disponivel": true
+    },
+    {
+        "nome": "Sigma 50mm f1.4",
+        "tipo": "Lente",
+        "serial": "LEN-282",
+        "valor_diaria": 56.86,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Pro 77",
+        "tipo": "Tripé",
+        "serial": "TRI-283",
+        "valor_diaria": 16.97,
+        "disponivel": true
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-284",
+        "valor_diaria": 7.94,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony NP-F970",
+        "tipo": "Bateria",
+        "serial": "BAT-285",
+        "valor_diaria": 19.4,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-286",
+        "valor_diaria": 47.8,
+        "disponivel": true
+    },
+    {
+        "nome": "HDMI 3m",
+        "tipo": "Cabo",
+        "serial": "CAB-287",
+        "valor_diaria": 9.77,
+        "disponivel": true
+    },
+    {
+        "nome": "DJI RS3",
+        "tipo": "Gimbal",
+        "serial": "GIM-288",
+        "valor_diaria": 71.58,
+        "disponivel": false
+    },
+    {
+        "nome": "Sennheiser MKE 600",
+        "tipo": "Microfone",
+        "serial": "MIC-289",
+        "valor_diaria": 21.79,
+        "disponivel": true
+    },
+    {
+        "nome": "Soundcraft Notepad 12FX",
+        "tipo": "Mesa de Áudio",
+        "serial": "MES-290",
+        "valor_diaria": 80.85,
+        "disponivel": true
+    },
+    {
+        "nome": "Feelworld FW279",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-291",
+        "valor_diaria": 86.01,
+        "disponivel": true
+    },
+    {
+        "nome": "V-Mount SWIT S-8082S",
+        "tipo": "Bateria",
+        "serial": "BAT-292",
+        "valor_diaria": 9.06,
+        "disponivel": true
+    },
+    {
+        "nome": "ADJ MyDMX 3.0",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-293",
+        "valor_diaria": 49.53,
+        "disponivel": true
+    },
+    {
+        "nome": "Atomos Ninja V",
+        "tipo": "Monitor de Vídeo",
+        "serial": "MON-294",
+        "valor_diaria": 48.93,
+        "disponivel": false
+    },
+    {
+        "nome": "Sony 85mm f1.8",
+        "tipo": "Lente",
+        "serial": "LEN-295",
+        "valor_diaria": 41.6,
+        "disponivel": true
+    },
+    {
+        "nome": "XLR 5m",
+        "tipo": "Cabo",
+        "serial": "CAB-296",
+        "valor_diaria": 5.52,
+        "disponivel": true
+    },
+    {
+        "nome": "Chauvet DMX-OB3",
+        "tipo": "Controladora de Luz",
+        "serial": "CON-297",
+        "valor_diaria": 36.8,
+        "disponivel": true
+    },
+    {
+        "nome": "Shure VP83F",
+        "tipo": "Microfone",
+        "serial": "MIC-298",
+        "valor_diaria": 40.74,
+        "disponivel": true
+    },
+    {
+        "nome": "Neewer Softbox 60x90cm",
+        "tipo": "Softbox",
+        "serial": "SOF-299",
+        "valor_diaria": 24.17,
+        "disponivel": true
+    },
+    {
+        "nome": "Sony NP-F970",
+        "tipo": "Bateria",
+        "serial": "BAT-300",
+        "valor_diaria": 9.31,
+        "disponivel": true
+    }
+]
